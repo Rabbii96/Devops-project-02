@@ -1,0 +1,22 @@
+# OS junk
+.DS_Store
+
+# Node / build junk
+node_modules
+dist
+*.log
+
+# Docker junk
+*.tar
+
+# Kubernetes junk
+*.kubeconfig
+
+# IDE junk
+.vscode
+.idea
+
+# Terraform (future)
+.terraform
+*.tfstate
+*.tfstate.*
