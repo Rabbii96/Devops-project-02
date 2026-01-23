@@ -19,7 +19,7 @@ pipeline {
   steps {
     sh '''
       minikube -p minikube docker-env --shell=bash > minikube-env.sh
-      source minikube-env.sh
+      . ./minikube-env.sh
       docker info
     '''
   }
