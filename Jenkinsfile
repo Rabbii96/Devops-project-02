@@ -15,13 +15,15 @@ pipeline {
       }
     }
 
-    stage('Use Minikube Docker') {
-      steps {
-        sh '''
-          eval $(minikube docker-env)
-        '''
-      }
-    }
+   stage('Use Minikube Docker') {
+  steps {
+    sh '''
+      minikube -p minikube docker-env --shell=bash > minikube-env.sh
+      source minikube-env.sh
+      docker info
+    '''
+  }
+}
 
     stage('Build Docker Image') {
       steps {
