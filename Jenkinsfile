@@ -15,15 +15,7 @@ pipeline {
       }
     }
 
-   stage('Use Minikube Docker') {
-  steps {
-    sh '''
-      minikube -p minikube docker-env --shell=bash > minikube-env.sh
-      . ./minikube-env.sh
-      docker info
-    '''
-  }
-}
+
 
     stage('Build Docker Image') {
       steps {
@@ -32,6 +24,14 @@ pipeline {
         '''
       }
     }
+    
+    stage('Load Image into Minikube') {
+  steps {
+    sh '''
+      minikube image load project02-web:multi
+    '''
+  }
+}
 
     stage('Deploy with Helm') {
       steps {
