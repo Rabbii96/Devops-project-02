@@ -1,3 +1,5 @@
+> **Credit:** this project follows [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) (DevOps bootcamp practice, 2026). I deployed it myself on my own AWS account to learn the services; the architecture and guide are from the original author.
+
 # Deploy Scalable VPC Architecture on AWS Cloud
 
 ![AWS-Cloud](https://imgur.com/AXD50yl.png)
